@@ -2,6 +2,7 @@
 
 Projet d'évaluation du cours **Base de données relationnelles, langage SQL et structure de données II**
 Keyce Informatique et IA — IUGEE, campus de Douala-Bonapriso — Enseignant : **M. TOBOU Patrick**
+Dépôt GitHub : https://github.com/MarcDelon/CC-SQL
 
 Groupe :
 - NZENANG TCHOUANTCHEU Marc Delon
