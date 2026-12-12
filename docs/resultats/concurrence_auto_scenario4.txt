@@ -1,0 +1,30 @@
+[B] depart	siege	siege2	prix	isolation
+[B] 2197	4841	4842	6500	REPEATABLE-READ
+[B] id_siege	id_bus	numero_siege
+[B] 4842	97	37
+[B] etape
+[B] B demande @s
+[B] ERROR 1213 (40001) at line 1: Deadlock found when trying to get lock; try restarting transaction
+[A] depart	siege	siege2	prix	isolation
+[A] 2197	4841	4842	6500	REPEATABLE-READ
+[A] id_siege	id_bus	numero_siege
+[A] 4841	97	36
+[A] etape
+[A] A demande @s2
+[A] id_siege	id_bus	numero_siege
+[A] 4842	97	37
+[A] etape
+[A] A obtient @s2
+----- extrait de SHOW ENGINE INNODB STATUS -----
+LATEST DETECTED DEADLOCK
+SELECT * FROM siege WHERE id_siege=@s2 FOR UPDATE
+*** (1) HOLDS THE LOCK(S):
+RECORD LOCKS space id 83 page no 20 n bits 368 index PRIMARY of table `billetterie`.`siege` trx id 5575 lock_mode X locks rec but not gap
+*** (1) WAITING FOR THIS LOCK TO BE GRANTED:
+RECORD LOCKS space id 83 page no 20 n bits 368 index PRIMARY of table `billetterie`.`siege` trx id 5575 lock_mode X locks rec but not gap waiting
+SELECT * FROM siege WHERE id_siege=@s FOR UPDATE
+*** (2) HOLDS THE LOCK(S):
+RECORD LOCKS space id 83 page no 20 n bits 368 index PRIMARY of table `billetterie`.`siege` trx id 5580 lock_mode X locks rec but not gap
+*** (2) WAITING FOR THIS LOCK TO BE GRANTED:
+RECORD LOCKS space id 83 page no 20 n bits 368 index PRIMARY of table `billetterie`.`siege` trx id 5580 lock_mode X locks rec but not gap waiting
+*** WE ROLL BACK TRANSACTION (2)

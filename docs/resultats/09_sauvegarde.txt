@@ -1,0 +1,24 @@
+Fichier    : /projet/sauvegarde/dumps/billetterie_20261212_203518.sql
+Taille     : 13M
+Duree      : 4684 ms
+Restauration terminee en 27775 ms
+
+Comparaison des volumes (originale / restauree) :
+  ville                 12       12  OK
+  ligne                132      132  OK
+  agence               101      101  OK
+  client               600      600  OK
+  bus                  100      100  OK
+  siege               5000     5000  OK
+  depart              2700     2700  OK
+  reservation        94149    94149  OK
+  paiement           85163    85163  OK
+  annulation          8307     8307  OK
+  remboursement       5807     5807  OK
+  liste_attente        739      739  OK
+  journal_audit       6491     6491  OK
+
+Objets programmes restaures :
+  procedures : 6
+  triggers   : 5
+  vues       : 6

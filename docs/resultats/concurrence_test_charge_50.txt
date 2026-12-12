@@ -1,0 +1,14 @@
+Procedure testee : sp_reserver
+Depart choisi : 2440   Siege dispute : 1931
+
+=== TEST A : 50 guichets veulent LE MEME siege au meme instant ===
+Reussites            : 1
+Refus 'deja reserve' : 49
+Refus par UNIQUE     : 0
+Duree totale         : 233 ms
+Reservations actives sur ce siege : 1
+
+=== TEST B : 50 clients reservent 50 sieges DIFFERENTS du meme depart ===
+Depart choisi : 2445
+Reussites : 50 / 50
+Duree totale : 300 ms

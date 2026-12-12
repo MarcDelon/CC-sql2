@@ -1,0 +1,4 @@
+sauvegarde/dumps/
+*.log
+__pycache__/
+~$*

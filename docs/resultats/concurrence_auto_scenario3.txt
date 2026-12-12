@@ -1,0 +1,34 @@
+===== READ COMMITTED =====
+[B] vente_B
+[B] OK : réservation 94099 à payer avant 20:49
+[A] etape
+[A] lecture 1
+[A] places_libres
+[A] 5
+[A] etape
+[A] lecture 2 (apres la vente de B)
+[A] places_libres
+[A] 4
+===== REPEATABLE READ =====
+[B] vente_B
+[B] OK : réservation 94100 à payer avant 20:49
+[A] etape
+[A] lecture 1
+[A] places_libres
+[A] 4
+[A] etape
+[A] lecture 2 (apres la vente de B)
+[A] places_libres
+[A] 4
+===== SERIALIZABLE =====
+[B] occupe
+[B] 0
+[B] etape
+[B] B insere
+[B] ERROR 1213 (40001) at line 1: Deadlock found when trying to get lock; try restarting transaction
+[A] occupe
+[A] 0
+[A] etape
+[A] A insere
+[A] etape
+[A] A insertion reussie

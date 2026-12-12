@@ -1,0 +1,15 @@
+[A] depart	siege	siege2	prix	isolation
+[A] 2197	4818	4824	6500	REPEATABLE-READ
+[A] deja_pris
+[A] 0
+[A] etape
+[A] A a insere, attend 3 s avant COMMIT
+[A] etape
+[A] A COMMIT
+[B] depart	siege	siege2	prix	isolation
+[B] 2197	4818	4824	6500	REPEATABLE-READ
+[B] deja_pris
+[B] 0
+[B] etape
+[B] B insere (va attendre)
+[B] ERROR 1062 (23000) at line 1: Duplicate entry '2197-4818' for key 'reservation.uq_siege_par_depart'

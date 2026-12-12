@@ -1,0 +1,13 @@
+# Lance un serveur MySQL 8.0 local pour le projet (port 3308 sur la machine)
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: billetterie_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root2026
+      TZ: Africa/Douala
+    ports:
+      - "3308:3306"
+    command: ["--default-time-zone=+01:00", "--event-scheduler=ON", "--innodb-print-all-deadlocks=ON"]
+    volumes:
+      - ./:/projet

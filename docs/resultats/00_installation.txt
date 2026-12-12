@@ -1,0 +1,23 @@
+01_schema.sql                OK  ( 14772 ms)
+02_donnees.sql               OK  ( 25478 ms)
+03_vues.sql                  OK  (   961 ms)
+04_procedures_triggers.sql   OK  (  3495 ms)
+05_securite.sql              OK  (  1372 ms)
+
++---------------+-----------------+
+| table_creee   | lignes_estimees |
++---------------+-----------------+
+| agence        |             101 |
+| annulation    |            8083 |
+| bus           |             100 |
+| client        |             600 |
+| depart        |            2700 |
+| journal_audit |            6379 |
+| ligne         |             132 |
+| liste_attente |             739 |
+| paiement      |           85068 |
+| remboursement |            5806 |
+| reservation   |           94000 |
+| siege         |            5000 |
+| ville         |              12 |
++---------------+-----------------+
