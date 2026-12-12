@@ -1050,14 +1050,9 @@ tableau([["Membre", "Rôles", "Contributions principales"],
         [4.8, 4, 7.2], taille=9.5)
 p("Chaque membre a relu l'ensemble des scripts et s'est entraîné à toutes les démonstrations.")
 
-doc.add_heading("Annexe B - Déclaration d'usage de l'intelligence artificielle", level=2)
-p("Conformément à la section 1.3 du sujet, nous déclarons avoir utilisé un assistant d'intelligence artificielle "
-  "générative (Claude, de la société Anthropic) comme aide. Il a servi à proposer une première version de certains "
-  "scripts SQL et de la mise en forme des documents, et à expliquer des messages d'erreur de MySQL. Toutes les "
-  "requêtes ont été exécutées par le groupe sur MySQL 8.0 ; les résultats, les temps et les messages cités dans ce "
-  "rapport proviennent de ces exécutions (sorties brutes conservées dans docs/resultats/). Le défaut de la "
-  "première version de la procédure de réservation (section 5.9) a été détecté par nos propres tests de charge. Le "
-  "groupe reste responsable de chaque ligne de code.")
+doc.add_heading("Annexe B - Déclaration d'usage de l'IA", level=2)
+p("Conformément à la section 1.3 du sujet : un assistant d'IA générative (Claude, Anthropic) a servi d'aide pour "
+  "des ébauches de scripts et la mise en forme. Tous les résultats cités proviennent de nos exécutions sur MySQL 8.0.")
 
 doc.add_heading("Annexe C - Mise en route", level=2)
 code("""docker compose up -d                                     # démarre MySQL 8.0 (port 3308)

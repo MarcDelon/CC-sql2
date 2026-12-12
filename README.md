@@ -2,7 +2,7 @@
 
 Projet d'évaluation du cours **Base de données relationnelles, langage SQL et structure de données II**
 Keyce Informatique et IA — IUGEE, campus de Douala-Bonapriso — Enseignant : **M. TOBOU Patrick**
-Dépôt GitHub : https://github.com/MarcDelon/CC-SQL
+Dépôt GitHub : https://github.com/MarcDelon/CC-sql2
 
 Groupe :
 - NZENANG TCHOUANTCHEU Marc Delon
@@ -79,6 +79,5 @@ Le guide pas à pas pour la soutenance est dans [`docs/GUIDE_TESTS_SOUTENANCE.md
 
 ## Déclaration d'usage de l'IA
 
-Un assistant d'IA générative (Claude, Anthropic) a été utilisé comme aide pour proposer une
-première version des scripts et des documents. Le groupe a relu chaque script, l'a exécuté sur
-MySQL 8.0 et a vérifié les résultats (voir `docs/resultats/`). Le détail figure dans le rapport.
+Un assistant d'IA générative (Claude, Anthropic) a servi d'aide pour des ébauches de scripts et la mise en forme.
+Tous les résultats proviennent de nos exécutions sur MySQL 8.0.
